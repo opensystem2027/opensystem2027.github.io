@@ -4,7 +4,7 @@ import "./globals.css";
 
 const title = "International Workshop on the GKLS Equation and Beyond";
 const description =
-  "A focused international workshop on non-Markovian quantum dynamics, open quantum systems, quantum information, statistical physics, and related fields, held at RIKEN Wako Campus.";
+  "An international workshop on Markovian and non-Markovian dynamics of open quantum systems, quantum information, quantum thermodynamics, and related fields, held at RIKEN Wako Campus.";
 
 export async function generateMetadata(): Promise<Metadata> {
   const requestHeaders = await headers();

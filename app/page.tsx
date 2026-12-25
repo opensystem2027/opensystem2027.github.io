@@ -104,9 +104,6 @@ export async function WorkshopPage({
                 <a className="button button-outline" href="#home-registration">
                   {registrationUrl ? "Register now" : "Registration — Coming Soon"}
                 </a>
-                <strong style={{ alignSelf: "center", color: "var(--navy-800)" }}>
-                  Registration is free of charge.
-                </strong>
               </div>
             </div>
 
@@ -150,7 +147,7 @@ export async function WorkshopPage({
                       </span>
                     )}
                     <small>
-                      The optional conference dinner is charged separately.
+                      <strong className="registration-fee">Registration is free of charge.</strong>
                       The number of participants may be limited due to venue
                       capacity.
                     </small>

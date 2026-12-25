@@ -522,6 +522,15 @@ summary {
   padding-top: 28px;
 }
 
+.registration-card .registration-fee {
+  color: var(--navy-800);
+  display: block;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
 .dates-card div {
   align-items: center;
   border-bottom: 1px solid var(--line);
@@ -595,7 +604,7 @@ summary {
 .topics-grid h3 {
   color: var(--navy-800);
   font-family: var(--sans);
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 600;
   line-height: 1.55;
   margin: 0;

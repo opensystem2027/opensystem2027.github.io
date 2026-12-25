@@ -19,13 +19,17 @@ export const workshop = {
   language: "English",
   expectedParticipants: "Approximately 50",
   summary:
-    "The GKLS equation, formulated fifty years ago, established the standard framework for the Markovian dynamics of open quantum systems. This workshop will discuss further developments in open quantum systems, with a focus on non-Markovian dynamics and related developments in the GKLS framework. Related topics include the application of the GKLS equation and information aspects of quantum many-body physics.",
+    "The GKLS equation, formulated fifty years ago, established the standard framework for the Markovian dynamics of open quantum systems. This workshop will discuss recent developments in open quantum systems, with a focus on Markovian and non-Markovian dynamics. We also welcome researchers interested in extending their work to open quantum systems.",
 };
 
 export const topics = [
-  "Non-Markovian dynamics of open quantum systems",
-  "GKLS equation",
+  "Non-Markovian dynamics",
+  "GKLS equation and its generalizations",
   "Quantum information and correlations",
+  "Quantum thermodynamics",
+  "Open quantum many-body physics",
+  "Non-Hermitian physics",
+  "Quantum control",
   "Experimental approaches to open quantum systems",
 ];
 

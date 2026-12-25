@@ -135,7 +135,7 @@ export async function WorkshopPage({
                         rel="noreferrer"
                         target="_blank"
                       >
-                        Open registration form
+                        <span style={{ textDecoration: "underline", textUnderlineOffset: "4px" }}>Registration form</span>
                         <span aria-hidden="true">↗</span>
                       </a>
                     ) : (
